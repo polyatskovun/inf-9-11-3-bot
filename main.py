@@ -10,7 +10,7 @@ bot = Bot(token=os.getenv("BOT_TOKEN"))
 dp = Dispatcher()
  
 main_kb = ReplyKeyboardMarkup(keyboard=[
-    [KeyboardButton(text="статистика"), KeyboardButton(text="заощадження")],
+    [KeyboardButton(text="Статистика"), KeyboardButton(text="заощадження")],
     [KeyboardButton(text="список справ"), KeyboardButton(text="мої плани ")]
 ], resize_keyboard=True)
 
